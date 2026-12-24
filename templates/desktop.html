@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Remote desktop</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    iframe { width: 100%; height: calc(100% - 55px); border: 0; }
+    header { height: 55px; display: flex; align-items: center; gap: 1rem; padding: 0 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Remote desktop</strong>
+    <form method="post" action="/logout">
+      <button type="submit">Log out</button>
+    </form>
+  </header>
+  <iframe src="{{ novnc_url }}" title="Remote desktop viewer"></iframe>
+</body>
+</html>
